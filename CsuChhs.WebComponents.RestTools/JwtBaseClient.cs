@@ -2,7 +2,6 @@
 using CsuChhs.WebComponents.Api.Exceptions;
 using RestSharp;
 using RestSharp.Authenticators;
-using RestSharp.Serializers.NewtonsoftJson;
 
 namespace CsuChhs.WebComponents.RestTools;
 
@@ -20,8 +19,7 @@ public class JwtBaseClient
         {
         };
 
-        return new RestClient(options,
-            configureSerialization: s => s.UseNewtonsoftJson());
+        return new RestClient(options);
     }
 
     /// <summary>
@@ -39,8 +37,7 @@ public class JwtBaseClient
             Authenticator = authenticator
         };
 
-        return new RestClient(options,
-            configureSerialization: s => s.UseNewtonsoftJson());
+        return new RestClient(options);
     }
     
     /// <summary>
