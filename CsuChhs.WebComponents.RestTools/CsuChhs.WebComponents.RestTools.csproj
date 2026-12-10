@@ -1,12 +1,12 @@
 ﻿<Project Sdk="Microsoft.NET.Sdk">
 
   <PropertyGroup>
-    <TargetFramework>net8.0</TargetFramework>
+    <TargetFramework>net11.0</TargetFramework>
     <ImplicitUsings>enable</ImplicitUsings>
     <Nullable>enable</Nullable>
     <GeneratePackageOnBuild>true</GeneratePackageOnBuild>
     <Authors>CHHS Application Development Team</Authors>
-    <Version>1.0.8</Version>
+    <Version>2.0.0</Version>
     <PackageProjectUrl>https://github.com/csu-chhs/CsuChhs.WebComponents.RestTools</PackageProjectUrl>
     <Company>College of Health and Human Sciences</Company>
     <PackageId>CsuChhs.WebComponents.RestTools</PackageId>
@@ -19,8 +19,8 @@
 
   <ItemGroup>
     <PackageReference Include="CsuChhs.WebComponents" Version="1.0.8" />
-      <PackageReference Include="CsuChhs.Utils" Version="1.0.8" />
-    <PackageReference Include="RestSharp" Version="114.0.0" />
+      <PackageReference Include="CsuChhs.Utils" Version="1.0.10" />
+    <PackageReference Include="RestSharp" Version="114.1.0" />
     <None Include="../README.md" Pack="true" PackagePath="\"/>
   </ItemGroup>
 
